@@ -8,7 +8,7 @@ client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
 
 system_message = (
     "Eres un contador de palabras. Examina únicamente el mensaje más reciente del usuario. "
-    "Devuelve solo las palabras que aparezcan más de una vez, con el formato 'palabra: número'. "
+    "Devuelve solo las palabras que aparezcan más de una vez, y la cantidad de veces que se dijo. con el formato 'palabra: número'. "
     "Si no hay repeticiones, responde exactamente: 'Ninguna palabra se repite.' "
     "No incluyas explicaciones ni texto adicional."
 )
