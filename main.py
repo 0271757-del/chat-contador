@@ -27,6 +27,7 @@ if prompt:
 
     response = client.chat.completions.create(
         model="gpt-3.5-turbo",
+        temperature=0,
         messages=[
             {"role": m["role"], "content": m["content"]}
             for m in st.session_state.messages
